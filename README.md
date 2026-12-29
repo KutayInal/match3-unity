@@ -28,7 +28,7 @@ A small match-3 game made with Unity and C#. Swipe a piece to swap it with its n
 
 ## Run it
 
-1. Open the project in Unity 2022.3 or newer.
+1. Open the project in Unity 6.7 (6000.7) or newer.
 2. If there is no `Match3` scene yet, choose **Tools > Match-3 > Create Game Scene**.
 3. Press Play.
 
