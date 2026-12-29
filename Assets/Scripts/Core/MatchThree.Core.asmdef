@@ -1,0 +1,7 @@
+{
+    "name": "MatchThree.Core",
+    "rootNamespace": "MatchThree.Core",
+    "references": [],
+    "autoReferenced": true,
+    "noEngineReferences": true
+}
